@@ -30,6 +30,15 @@ From investigating LLM reliability and geospatial intelligence to building distr
 
 🟢 Open to AI/ML internships, full-time roles and research collaborations.
 
+<div align="center">
+
+<img src="https://img.shields.io/badge/CGPA-9.23-FF6B2C?style=for-the-badge&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/HACKATHONS-8%2B-FF6B2C?style=for-the-badge&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/RESEARCH-CAIR%20·%20DRDO-FF6B2C?style=for-the-badge&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/FOCUS-LLM%20RELIABILITY%20·%20GeoAI-FF6B2C?style=for-the-badge&labelColor=0d1117"/>
+
+</div>
+
 <sub>Project labels: ![LIVE](https://img.shields.io/badge/LIVE-2EA043?style=flat-square) deployed and accessible · ![SOURCE](https://img.shields.io/badge/SOURCE-6E7681?style=flat-square) repository available, no public deployment · ![RESEARCH](https://img.shields.io/badge/RESEARCH-FF6B2C?style=flat-square) research or experimental work</sub>
 
 ---
@@ -211,10 +220,10 @@ Deployed with **Vercel** (web apps), **Render** (backend APIs), **Streamlit** (M
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=akashcodes23&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=FF6B2C&icon_color=FF6B2C&include_all_commits=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akashcodes23&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=FF6B2C"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=akashcodes23&theme=github_dark"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=akashcodes23&theme=github_dark"/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=akashcodes23&theme=github-dark&hide_border=true&area=true&color=FF6B2C&line=FF6B2C&point=FFFFFF"/>
+<img src="https://raw.githubusercontent.com/akashcodes23/akashcodes23/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake"/>
 
 </div>
 
